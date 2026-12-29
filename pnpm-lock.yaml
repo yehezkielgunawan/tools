@@ -239,10 +239,10 @@ importers:
         version: 0.11.2(jiti@2.7.0)
       '@rstest/adapter-rsbuild':
         specifier: ^0.11.12
-        version: 0.11.12(@rsbuild/core@2.2.5)(@rstest/core@0.11.12(happy-dom@20.14.3))
+        version: 0.11.12(@rsbuild/core@2.2.5)(@rstest/core@0.11.12(happy-dom@20.14.6))
       '@rstest/core':
         specifier: ^0.11.12
-        version: 0.11.12(happy-dom@20.14.3)
+        version: 0.11.12(happy-dom@20.14.6)
       '@testing-library/dom':
         specifier: ^10.4.1
         version: 10.4.1
@@ -268,8 +268,8 @@ importers:
         specifier: ^5.7.37
         version: 5.7.37
       happy-dom:
-        specifier: ^20.14.0
-        version: 20.14.3
+        specifier: ^20.14.6
+        version: 20.14.6
       rsbuild-plugin-pwa:
         specifier: ^2.10.0
         version: 2.10.0(@rsbuild/core@2.2.5)(supports-color@10.2.2)
@@ -2348,8 +2348,8 @@ packages:
   graceful-fs@4.2.11:
     resolution: {integrity: sha512-RbJ5/jmFcNNCcDV5o9eTnBLJ/HszWV0P73bc+Ff4nS/rJj+YaS6IGyiOL0VoBYX+l1Wrl3k63h/KrH+nhJ0XvQ==}
 
-  happy-dom@20.14.3:
-    resolution: {integrity: sha512-0KMb/Eh8rsd+aMNkOk5h8LkAjo9Na1aksnEGmsuZf+GXl6UkAdIi0VbUHU7d59lXhNmawODgwwuCMiZpCxwwCw==}
+  happy-dom@20.14.6:
+    resolution: {integrity: sha512-5DDsf4QmEIlRL6NkCv/fxSjYHHkZceL/IaYQdJc2h3G7DRTEai++VTjbfL0LB9geW2VrA3+vrjF3Efx+OTtX0Q==}
     engines: {node: '>=20.0.0'}
 
   has-bigints@1.1.0:
@@ -4618,17 +4618,17 @@ snapshots:
     optionalDependencies:
       '@rspack/core': 2.2.3(@swc/helpers@0.5.23)
 
-  '@rstest/adapter-rsbuild@0.11.12(@rsbuild/core@2.2.5)(@rstest/core@0.11.12(happy-dom@20.14.3))':
+  '@rstest/adapter-rsbuild@0.11.12(@rsbuild/core@2.2.5)(@rstest/core@0.11.12(happy-dom@20.14.6))':
     dependencies:
       '@rsbuild/core': 2.2.5
-      '@rstest/core': 0.11.12(happy-dom@20.14.3)
+      '@rstest/core': 0.11.12(happy-dom@20.14.6)
 
-  '@rstest/core@0.11.12(happy-dom@20.14.3)':
+  '@rstest/core@0.11.12(happy-dom@20.14.6)':
     dependencies:
       '@rsbuild/core': 2.2.5
       '@types/chai': 5.2.3
     optionalDependencies:
-      happy-dom: 20.14.3
+      happy-dom: 20.14.6
     transitivePeerDependencies:
       - '@module-federation/runtime-tools'
       - core-js
@@ -5268,7 +5268,7 @@ snapshots:
 
   graceful-fs@4.2.11: {}
 
-  happy-dom@20.14.3:
+  happy-dom@20.14.6:
     dependencies:
       '@types/node': 24.13.4
       '@types/whatwg-mimetype': 3.0.2
