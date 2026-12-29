@@ -3,6 +3,7 @@ updates:
   # Dependabot uses the npm ecosystem for pnpm projects.
   - package-ecosystem: "npm"
     directory: "/"
+    open-pull-requests-limit: 4
     schedule:
       interval: "weekly"
     commit-message:
@@ -10,6 +11,7 @@ updates:
 
   - package-ecosystem: "github-actions"
     directory: "/"
+    open-pull-requests-limit: 1
     schedule:
       interval: "weekly"
     commit-message:
