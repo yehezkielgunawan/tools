@@ -183,8 +183,8 @@ importers:
         specifier: ^0.8.3
         version: 0.8.3
       libheif-js:
-        specifier: 1.23.5
-        version: 1.23.5
+        specifier: 1.23.7
+        version: 1.23.7
       lucide-react:
         specifier: ^1.45.0
         version: 1.45.0(react@19.3.0)
@@ -2564,8 +2564,8 @@ packages:
     resolution: {integrity: sha512-qsda+H8jTaUaN/x5vzW2rzc+8Rw4TAQ/4KjB46IwK5VH+IlVeeeje/EoZRpiXvIqjFgK84QffqPztGI3VBLG1A==}
     engines: {node: '>=6'}
 
-  libheif-js@1.23.5:
-    resolution: {integrity: sha512-umXZPthnWZtF3iG/5mQG+AZ2V6i0UeYpo3z2CkggTEgL8dKmIIwJT6TDuAMuabXa1yTW8uJ1ZAgR+CxNTklYYw==}
+  libheif-js@1.23.7:
+    resolution: {integrity: sha512-jX25Uc3WYfIG3w3FJAMOIsW+H1mbnjcTA9S0E+a272o4WKQNgUBXMhWpPFijvwzHU2D0nKVuNx0zJY4qYk0dwg==}
     engines: {node: '>=8.0.0'}
 
   lie@3.3.0:
@@ -5468,7 +5468,7 @@ snapshots:
 
   leven@3.1.0: {}
 
-  libheif-js@1.23.5: {}
+  libheif-js@1.23.7: {}
 
   lie@3.3.0:
     dependencies:
