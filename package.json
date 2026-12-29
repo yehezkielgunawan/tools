@@ -52,7 +52,7 @@
     "@types/react": "^19.2.18",
     "@types/react-dom": "^19.2.7",
     "daisyui": "^5.7.37",
-    "happy-dom": "^20.14.0",
+    "happy-dom": "^20.14.6",
     "rsbuild-plugin-pwa": "^2.10.0",
     "sharp": "^0.35.4",
     "tailwindcss": "^4.3.5",
